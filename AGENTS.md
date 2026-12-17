@@ -46,3 +46,7 @@ Architecture inspired by:
 - SigmaOS Wiki (documentation system)
 - Debian Wiki (category-based organization)
 - Gentoo Wiki (category tree structure)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-wiki-client-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
