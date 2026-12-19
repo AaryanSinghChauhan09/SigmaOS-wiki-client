@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wiki-client-maintenance
-description: Maintain SigmaOS-wiki-client (system): SigmaOS wiki-client component - SigmaOS wiki documentation management
+description: "Maintain SigmaOS-wiki-client (system): SigmaOS wiki-client component - SigmaOS wiki documentation management"
 ---
 
 # SigmaOS-wiki-client Maintenance & Parity Skill
