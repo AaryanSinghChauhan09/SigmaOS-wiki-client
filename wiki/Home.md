@@ -1,6 +1,6 @@
 # SigmaOS-wiki-client
 
-SigmaOS wiki-client component - SigmaOS wiki documentation management
+SigmaOS wiki-client - SigmaOS wiki documentation management.
 
 ## Overview
 
