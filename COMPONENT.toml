@@ -7,3 +7,6 @@ category = "System"
 keywords = ["sigmaos", "wiki", "documentation", "management"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client.git"
+
+[maturity]
+status = "implemented"
