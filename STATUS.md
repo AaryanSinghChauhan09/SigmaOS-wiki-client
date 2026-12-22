@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS wiki-client component - SigmaOS wiki documentation management
+- **Description:** SigmaOS wiki-client - SigmaOS wiki documentation management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `wiki-client` · Version `0.1.0` · Kind `-wiki-client` · Category `System`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
