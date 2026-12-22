@@ -6,7 +6,7 @@ SigmaOS wiki-client component - SigmaOS wiki documentation management
 
 SigmaOS-wiki-client is a SigmaOS component. **Category:** System
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-wiki-client`
 
 **Depends on:** (none)
 

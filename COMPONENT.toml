@@ -8,5 +8,9 @@ keywords = ["sigmaos", "wiki", "documentation", "management"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client.git"
 
+[contract]
+provides = ["sigmaos-wiki-client"]
+depends_on = []
+
 [maturity]
 status = "implemented"
