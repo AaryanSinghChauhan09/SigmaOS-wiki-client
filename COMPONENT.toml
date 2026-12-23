@@ -1,5 +1,5 @@
 [component]
-name = "wiki-client"
+name = "SigmaOS-wiki-client"
 version = "0.1.0"
 description = "SigmaOS wiki-client - SigmaOS wiki documentation management"
 license = "GPL-3.0-or-later"
