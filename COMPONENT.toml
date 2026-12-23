@@ -2,6 +2,7 @@
 name = "SigmaOS-wiki-client"
 version = "0.1.0"
 description = "SigmaOS wiki-client - SigmaOS wiki documentation management"
+language = "rust"
 license = "GPL-3.0-or-later"
 category = "System"
 keywords = ["sigmaos", "wiki", "documentation", "management"]
@@ -14,3 +15,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
